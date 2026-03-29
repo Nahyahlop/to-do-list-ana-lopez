@@ -30,8 +30,8 @@ export const Todolist = () => {
         setLista(elementos)
     }
     return (
-        <>
-            <h1>To Do List</h1>
+        <div className= "container paper">
+           
             <div className="input-group flex-nowrap">
                 <input type="text" className="form-control" placeholder="Agregar tarea" aria-label="Username" aria-describedby="addon-wrapping" value={tarea} onChange={agregar} onKeyDown={agregarALaLista}/>
             </div>
@@ -45,8 +45,8 @@ export const Todolist = () => {
                 
             </ul>
 
-            <p>{lista.length} item left</p>
+            <p className="itemsleft">{lista.length} item left</p>
 
-        </>
+        </div>
     )
 }

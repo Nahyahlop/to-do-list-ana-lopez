@@ -8,9 +8,9 @@ import {Todolist} from "./Todolist.jsx";
 const Home = () => {
 	return (
 		<div className="text-center">
+            <h1>todos</h1>
             <Todolist/>
 
-			
 		</div>
 	);
 };
